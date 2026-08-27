@@ -424,7 +424,7 @@ if ultima_carga:
 # --------------------------------------------------------------------------
 
 st.markdown('<div class="eyebrow">MDEP · Dirección de Riesgos y Aseguramiento Agropecuario</div>', unsafe_allow_html=True)
-st.markdown("# Seguimiento — Plan de Contingencia Fenómeno El Niño")
+st.markdown("# Seguimiento — Plan de Contingencia Evento El Niño")
 st.markdown(
     '<div class="subtitle">Actividades planificadas por proceso GIRD, dependencia responsable '
     'y avance de ejecución presupuestaria.</div>',
