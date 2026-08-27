@@ -1,0 +1,298 @@
+{
+  "_meta": {
+    "last_processed_hash": "b0f2fd0e495e8ae8800004657937bcf3e48f11ef"
+  },
+  "actividades": {
+    "ACT601": {
+      "fingerprint": "427ce8409271c286496e7d72e34e736ff946b1b9",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT603": {
+      "fingerprint": "6e00225171cd1e4b5bde1d85aa97f399c03decc8",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT605": {
+      "fingerprint": "dd87a7324656d4bc61ce8b64349a94ce1f0454c0",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT608": {
+      "fingerprint": "1fad93896ea4972c87f480d6089dfb76b79dd868",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT609": {
+      "fingerprint": "3c89af1958e0ed31f26742104ddcc1843cac182f",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT617": {
+      "fingerprint": "37d5c2a05cdd1a09a1d0914c10c9babd1d33377f",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT619": {
+      "fingerprint": "61f538bb789b03e5701caddaab35be5b6bccd1c2",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT622": {
+      "fingerprint": "ec62599ec1ac6f7558453b9b99624dd2e42c5275",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT630": {
+      "fingerprint": "95a16735e5ff51d132baf02faaeb4c1f06833818",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT631": {
+      "fingerprint": "ba8793b758a4e5ddeceeb35026fb0a89f39a9346",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT632": {
+      "fingerprint": "8e8870fa9e56ced5c4d49b39581480664db81ede",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT633": {
+      "fingerprint": "ca135b2daf26aa498e5640c2630a97d949d76873",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT634": {
+      "fingerprint": "429f3a833ebcda6b4c87e51e33ea00c80f8f2d80",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT635": {
+      "fingerprint": "cabd0604aee04b14c0eb1d07e6635bbfa451c0b2",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT636": {
+      "fingerprint": "a023d6042135e69fe49d5c255f7b6da2055de130",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT637": {
+      "fingerprint": "2aeb91d87bcc4e1c387b918b2d1a1dd74aa0cb7a",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT638": {
+      "fingerprint": "8bfa5e24cad515742303d5292dcf942ae9d24b3c",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT639": {
+      "fingerprint": "aaec25578fd3dd049da70d294ede0309376987e8",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT640": {
+      "fingerprint": "1474646434a4b016d865f6c1fb73d6d26b0c4131",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT641": {
+      "fingerprint": "ef615048df5c33b8250c9aa8438283b82346471a",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT642": {
+      "fingerprint": "73590d6cb8fc870a725967a6883689894e9d948b",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT643": {
+      "fingerprint": "97b1957449fe5999efe2d0aab01b1190c39d958f",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT644": {
+      "fingerprint": "a75bed0b5293eae23a3e025dc83a851eba17a915",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT645": {
+      "fingerprint": "f242cd7b5b71cee5d5031dec669548f1548b52ea",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT646": {
+      "fingerprint": "9a5d64e00671b95eda88ee3f60ed5b199d0ea708",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT647": {
+      "fingerprint": "27c8b116263b9b6ab09cee0abd8b460d033e2c04",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT648": {
+      "fingerprint": "475a8bdaa6a4ae80b9362b72d39c9414e64e1afb",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT649": {
+      "fingerprint": "62965e9885f0f4983d1512cf57b6652233b9679e",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT650": {
+      "fingerprint": "bd9e13e853205ecdcd013248e9f2ff0b60c46757",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT651": {
+      "fingerprint": "caaa38f981c7644164781991ee021a9a1b59c174",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT652": {
+      "fingerprint": "a668f8c91e7aa13b7b1d8164cd18b68cd9b41281",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT653": {
+      "fingerprint": "03a75f06527be65d8dbf8f0fd56e2d80bba136f5",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT664": {
+      "fingerprint": "128c3ea89068c74e12baed88adf2afcf37be6762",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT665": {
+      "fingerprint": "02c7d7c46c305a77c191013887d02b0489b1b5f1",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT666": {
+      "fingerprint": "7074b82ce7c9457e2574b222eb9ef3a9988a8655",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT667": {
+      "fingerprint": "4c990ca4a5726251b8a21d7f963d14e83011c33e",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT668": {
+      "fingerprint": "7b2a45be41dc4aa8a5b14dd08a22552bbc077117",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT669": {
+      "fingerprint": "d466347fc178910525e2ba95a831d8a502e11428",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT670": {
+      "fingerprint": "dab529102629abe1f50fa930ab7aee55bad0f213",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT671": {
+      "fingerprint": "21961ef45c16c1f544f3c9723c6ccd8d3afc525e",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT672": {
+      "fingerprint": "3e2444995d83b41c2e5332f0237be98df5440805",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT673": {
+      "fingerprint": "15eaff044ff49b05e17c11008cdb7f9a17e10ba4",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT674": {
+      "fingerprint": "ed0f07d2c83f67ddc384f191e5d2d5498c96a13d",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT675": {
+      "fingerprint": "833caba1c3ed917e407366ab2ff6dc27da3c15d9",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT676": {
+      "fingerprint": "75edec6fccb0290264e6a461e1d617cfc866a955",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT681": {
+      "fingerprint": "e9c7047ae214c1b98207fff7d9eb39c4d7a6d97f",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT684": {
+      "fingerprint": "a9facb75c63c1db05b1dd64d683404b46b7b4eab",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT689": {
+      "fingerprint": "555df82ad0289121a4615dbcba11b0b3762be694",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT690": {
+      "fingerprint": "3cacd01a22bdd6ede5a409ab916ee3208eb31024",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT691": {
+      "fingerprint": "b42b9708d5d9cc222b24d3055489094179adb09e",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "ACT693": {
+      "fingerprint": "6e9f1ccb6a88311f302d74439b47939d28b02c3b",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "SIN-COD-F53": {
+      "fingerprint": "d0056314d880fd0835ca4b99733383a828e661a4",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "SIN-COD-F54": {
+      "fingerprint": "3101e56d1c8b43b906ca93495fe61fa731f46421",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "SIN-COD-F55": {
+      "fingerprint": "958affb17b55f47ecbe6bdbf9ea1b5eee73ba7c0",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "SIN-COD-F56": {
+      "fingerprint": "419b79b0a2ac7dd7b0d79c289bf1ec46f2f8838e",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    },
+    "SIN-COD-F57": {
+      "fingerprint": "14efba07a75924411a254f453bd14b39329df627",
+      "first_seen": "2026-08-27T08:59:43",
+      "last_updated": "2026-08-27T08:59:43"
+    }
+  },
+  "cargas": [
+    {
+      "fecha": "2026-08-27T08:59:43",
+      "archivo": "Matriz original",
+      "total": 56,
+      "nuevas": 56,
+      "modificadas": 0,
+      "sin_cambios": 0,
+      "ausentes": 0
+    }
+  ]
+}
