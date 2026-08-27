@@ -1,5 +1,5 @@
 """
-Dashboard de Seguimiento — Plan de Contingencia Fenómeno El Niño (MDEP)
+Dashboard de Seguimiento — Plan de Contingencia Evento El Niño (MDEP)
 ------------------------------------------------------------------------
 Ejecutar con:
     pip install -r requirements.txt
@@ -49,7 +49,7 @@ import streamlit as st
 # --------------------------------------------------------------------------
 
 st.set_page_config(
-    page_title="Seguimiento GIRD — Plan de Contingencia El Niño",
+    page_title="Seguimiento GIRD — Plan de Contingencia Evento El Niño",
     page_icon="🌾",
     layout="wide",
 )
@@ -717,4 +717,5 @@ st.caption(
     "Dashboard generado a partir de la matriz de seguimiento del Plan de Contingencia El Niño. "
     "Sube una nueva versión desde la barra lateral (misma estructura de columnas) para actualizar los datos."
 )
+
 
